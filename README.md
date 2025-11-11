@@ -1,18 +1,50 @@
-# TechTrailblaze-Marketing
-"A visually stunning and dynamically interactive website crafted with HTML, CSS, and JS, offering seamless navigation and engaging user experiences."
------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-### Demo Screeshots
+# 🌟 Elakiyaa Marketing Website
 
-![desktop](https://github.com/Ashok-713/TechTrailblaze-Marketing/assets/102814093/b0208fb7-70c1-414c-9915-7867a4c016d0)
------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-### Prerequisites
+A modern and visually appealing website built using **HTML**, **CSS**, and **JavaScript** — designed to promote job opportunities, connect job seekers, and help employers discover new talent through the **Elakiyaa Jobs App**.
 
-Before you begin, ensure you have met the following requirements:
+---
 
-* [Git](https://git-scm.com/downloads "Download Git") must be installed on your operating system.
-_______________________________________________________________________________________________________________________________________________________________________________________________________________________
-### Demo Link
+## 🚀 Features
 
-LINK: https://ashok-713.github.io/TechTrailblaze-Marketing/
------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+✅ Responsive design for mobile and desktop  
+✅ Dynamic job categories & listings  
+✅ App promotion banner with CTA buttons  
+✅ SEO-optimized content for better visibility  
+✅ Interactive animations for better engagement  
+
+---
+
+## 🖼️ Demo Preview
+
+*(Add your own screenshots here — you can drag & drop images into this README)*
+
+---
+
+## 🧰 Technologies Used
+
+- **HTML5** – Structure  
+- **CSS3** – Styling and layout  
+- **JavaScript (ES6)** – Interactive elements  
+- **GitHub Pages** – Hosting and version control  
+
+---
+
+## 📱 Live Demo
+
+🔗 [View Website](https://manimekhala7.github.io/Elakiyaa/)
+
+---
+
+## 💡 About Elakiyaa
+
+Elakiyaa connects **Job Seekers, HRs, and Employers** to make hiring easier.  
+The app helps people find jobs across all qualification levels — from **10th, 12th, Diploma, ITI, and Degree holders**.
+
+---
+
+## 📬 Contact
+
+📧 Email: info@elakiyaa.com  
+🌐 Website: [https://elakiyaa.com](https://elakiyaa.com)  
+📍 Tirunelveli, Tamil Nadu  
+
